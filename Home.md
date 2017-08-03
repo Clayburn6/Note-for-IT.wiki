@@ -1,1 +1,6 @@
-Welcome to the Note-for-IT wiki!
+<br>
+<br>
+<br>
+<br>
+<br>
+<h1 align="center">Technology Create Kindom</h1>
