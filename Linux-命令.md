@@ -30,4 +30,4 @@ umask 002 修改默认创建文件时候的权限，此时只拿掉others的w权
 
 ### 文件查找
 * which 查找命令
-* Type
+* type
