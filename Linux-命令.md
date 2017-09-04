@@ -31,3 +31,12 @@ umask 002 修改默认创建文件时候的权限，此时只拿掉others的w权
 ### 文件查找
 * which 查找命令
 * type
+* whereis/locate 根据数据查找（updatedb更新数据库）
+* find 在硬盘上查找
+
+### 文件系统
+* 索引式文件系统：superblock记录此 filesystem 的整体信息，包括inode/block的总量、使用量、剩余量， 以及文件系统的格式与相关信息等。inode记录文件的属性，一个文件占用一个inode，同时记录此文件的数据所在的 block 号码，block实际记录文件的内容，若文件太大时，会占用多个 block。
+* 闪存系统（FAT）：采用聊表方式将多个block连接。
+
+### 磁盘分区 fdisk
+用df来查看，用fdisk进入fdisk环境，m列出所有命令。
