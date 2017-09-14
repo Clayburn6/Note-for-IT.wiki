@@ -44,7 +44,7 @@ public class Permission {
 }
 
 ```
-#### OneToMany、ManyToOne的双向关联   
+#### 3. OneToMany、ManyToOne的双向关联   
 如果不在@OneToMany中加mappedy属性就会产生中间表，与@OneToMany一起使用此时通常在@ManyToOne的注解下再添上注解@Joincolumn(name=" ")来指定外键的名字，多的一方为关系维护端
 具体代码如下
 ```
