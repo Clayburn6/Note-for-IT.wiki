@@ -111,7 +111,7 @@ private Wife wife;
 @OneToOne(mappedBy="wife")
 private Husband husband;
 ```
-### 多对多
+### 多对多关联
 说明：用户和角色是多对多关系
 #### 1. ManyToMany单向  
 可以从在设置了关联关系的一方获取另一方的数据 但是反过来不行  
